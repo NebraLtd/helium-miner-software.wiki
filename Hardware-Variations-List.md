@@ -7,4 +7,4 @@
 | Nebra Beaglebone Light Hotspot | NEBHNT-BBB | 1.0 |  |   |   |  Light | In Planning |
 | Nebra Pocket Beagle Light Hotspot | NEBHNT-PBB | 1.0 |   |   |   | Light | In Planning |
 | Nebra Hotspot HAT RockPi4 | NEBHNT-HHRK4 | 1.0 | 149 |   |   |  Full |  |
-| Nebra Hotspot HAT RPi | NEBHNT-HHRPI | 0.0 | 22 | Full |   |   |  Should be compatible with 3+ & 4 |
+| Nebra Hotspot HAT RPi | NEBHNT-HHRPI | 0.0 | 22 |   |   |  Full |  Should be compatible with 3+ & 4 |
