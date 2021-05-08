@@ -29,4 +29,4 @@ These would also depend on their SOCs being supported by Balena.
 | Rak Hotspot Miner |  |  |  |   |   | Full |  |
 | OG Helium Hotspot |  |  |  |   |   |  Full |  |
 | Syncrobit Hotspot |  |  |  |   |   |  Full |  |
-| Bobcat Hotspot |  |  |  |   |   |   | Full |  |
+| Bobcat Hotspot |  |  |  |   |   | Full |  |
