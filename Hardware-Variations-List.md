@@ -1,3 +1,7 @@
+The following are used to track software variables required based from the Identifier provided.
+
+# Nebra Hotspots
+
 | Model | ENV Identifier | SPI Bus | Reset Pin | Status LED | Button |Type | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nebra Indoor Hotspot Gen 1 | NEBHNT-IN1 | 1.2 | 38 |   |   | Full | CM3 based |
@@ -8,3 +12,16 @@
 | Nebra Pocket Beagle Light Hotspot | NEBHNT-PBB | 1.0 |   |   |   | Light | In Planning |
 | Nebra Hotspot HAT RockPi4 | NEBHNT-HHRK4 | 1.0 | 149 |   |   |  Full |  |
 | Nebra Hotspot HAT RPi | NEBHNT-HHRPI | 0.0 | 22 |   |   |  Full |  Should be compatible with 3+ & 4 |
+
+# Third Party Hotspots
+
+We may be adding in support for other vendor's hotspots to use our software soon. Here are the variables for those.
+
+These would also depend on their SOCs being supported by Balena.
+
+| Model | ENV Identifier | SPI Bus | Reset Pin | Status LED | Button |Type | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Rak Hotspot Miner |  |  |  |   |   | Full |  |
+| OG Helium Hotspot |  |  |  |   |   |  Full |  |
+| Syncrobit Hotspot |  |  |  |   |   |  Full |  |
+| Bobcat Hotspot |  |  |  |   |   |   | Full |
