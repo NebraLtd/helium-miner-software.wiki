@@ -1,3 +1,5 @@
+This is a list of Wi-Fi adaptors we've validated work with the Balena OS based on Nebra Helium Hotspots.
+
 | Module | Status |  Notes |
 | --- | --- | --- | 
 | RT5370 | Fully working |  | 
