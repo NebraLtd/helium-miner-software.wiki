@@ -10,8 +10,8 @@ All numbers below are their GPIO / BCM Numbers, not physical pin numbers.
 | Nebra Outdoor Hotspot Gen 1 | NEBHNT-OUT1 | 1.2 | 38 | 25 | 24 |  Full | CM3 based |
 | Nebra Pi 0 Light Hotspot S | NEBHNT-LGT-ZS | 1.2 | 22 | 24 | 23 |  Light | SPI Based Ethernet |
 | Nebra Pi 0 Light Hotspot X | NEBHNT-LGT-ZX | 1.2 | 22 | 24 | 23 |  Light |  USB Based Ethernet |
-| Nebra Beaglebone Light Hotspot | NEBHNT-BBB | 1.0 |  | 31  | 30  |  Light | In Planning |
-| Nebra Pocket Beagle Light Hotspot | NEBHNT-PBB | 1.0 |   |   |   | Light | In Planning |
+| Nebra Beaglebone Light Hotspot | NEBHNT-BBB | 1.0 | 60 | 31  | 30  |  Light | In Planning |
+| Nebra Pocket Beagle Light Hotspot | NEBHNT-PBB | 1.0 | 60 | 31 | 30 | Light | In Planning |
 | Nebra Hotspot HAT RockPi4 | NEBHNT-HHRK4 | 1.0 | 149 | 156 | 154 |  Full | In Planning |
 | Nebra Hotspot HAT RPi | NEBHNT-HHRPI | 0.0 | 22 | 24 | 23 |  Full |  Should be compatible with 3+ & 4 |
 | Nebra Hotspot HAT RPi LIGHT | NEBHNT-HHRPL | 0.0 | 22 | 24 | 23 |  Light |  Light is compatible with all 40 pin headers |
