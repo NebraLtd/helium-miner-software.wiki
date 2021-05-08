@@ -1,5 +1,5 @@
 | Model | ENV Identifier | SPI Bus | Reset Pin | Type | Notes |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 | Nebra Indoor Hotspot Gen 1 | NEBHNT-IN1 | 1.2 | 38 | Full | CM3 based |
 | Nebra Outdoor Hotspot Gen 1 | NEBHNT-OUT1 | 1.2 | 38 | Full | CM3 based |
 | Nebra Pi 0 Light Hotspot S | NEBHNT-LGT-ZS | 1.2 | 22 | Light | SPI Based Ethernet |
