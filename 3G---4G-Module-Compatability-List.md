@@ -1,5 +1,4 @@
-Either test, or re-test to confirm the following modules work.
-
+This is a list of 3G/4G Modules adaptors we've validated work with the Balena OS based on Nebra Helium Hotspots.
 | Module | Status | Notes |
 | --- | --- | --- |
 | EG21-G | To Be Tested |  |
