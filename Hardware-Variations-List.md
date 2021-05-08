@@ -14,6 +14,7 @@ All numbers below are their GPIO / BCM Numbers, not physical pin numbers.
 | Nebra Pocket Beagle Light Hotspot | NEBHNT-PBB | 1.0 |   |   |   | Light | In Planning |
 | Nebra Hotspot HAT RockPi4 | NEBHNT-HHRK4 | 1.0 | 149 | 156 | 154 |  Full | In Planning |
 | Nebra Hotspot HAT RPi | NEBHNT-HHRPI | 0.0 | 22 | 24 | 23 |  Full |  Should be compatible with 3+ & 4 |
+| Nebra Hotspot HAT Tinkerboard 2 | NEBHNT-HHTK2 | 2.0 | 167 | 163 | 162 |  Full |  Should be compatible with 3+ & 4 |
 
 # Third Party Hotspots
 
