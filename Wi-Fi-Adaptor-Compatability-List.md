@@ -1,0 +1,8 @@
+| Module | Status |  Notes |
+| --- | --- | --- | 
+| RT5370 | Fully working |  | 
+| RTL8188EUS | Fully working | (CHIP_8188E_Normal_Chip_TSMC_UNKNOWN_CUT)  | 
+| RTL8188ETV | Fully working | Identifies as EUS in lsusb,  (CHIP_8188E_Normal_Chip_TSMC_D_CUT_1T1R_RomVer) | 
+| RTL8821CU | No  | Also does not work on UB 20.04 / KERN 5.8 | 
+| RTL8723BU | No | Does work on UB 20.04 / KERN 5.8 | 
+| MT7601U | To Be Tested  |  | 
