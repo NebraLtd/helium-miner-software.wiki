@@ -25,8 +25,8 @@ We may be adding in support for other vendor's hotspots to use our software soon
 These would also depend on their SOCs being supported by Balena.
 
 | Model | SOC/SBC | ENV Identifier | SPI Bus | Reset Pin | Status LED | Button |Type | Notes |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Rak Hotspot Miner | BCM2711 (Pi4 2gb RAM)  |  |  |   |   | Full |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Rak Hotspot Miner | BCM2711 (Pi4 2gb RAM)  | |  |  |   |   | Full |  |
 | OG Helium Hotspot | BCM2711 (Pi4 2gb RAM) | |  |  |   |   |  Full |  |
 | Syncrobit Hotspot 1 (Pi) | | |  |  |  |   |   |  Full |  | 
 | Syncrobit Hotspot 2 (RK) |  | | |  |  |   |   |  Full |  | 
