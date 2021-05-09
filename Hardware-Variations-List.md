@@ -28,6 +28,6 @@ These would also depend on their SOCs being supported by Balena.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rak Hotspot Miner | BCM2711 (Pi4 2gb RAM)  | |  |  |   |   | Full |  |
 | OG Helium Hotspot | BCM2711 (Pi4 2gb RAM) | |  |  |   |   | Full |  |
-| Syncrobit Hotspot 1 (Pi) |  |  |  |  |  |   |   | Full |  |
-| Syncrobit Hotspot 2 (RK) |  |  |  |  |  |   |   | Full |  |
+| Syncrobit Hotspot 1 (Pi) |  |  |  |  |   |   | Full |  |
+| Syncrobit Hotspot 2 (RK) |  |  |  |  |   |   | Full |  |
 | Bobcat Miner 300 |  |  |  |  |   |   | Full |  |
