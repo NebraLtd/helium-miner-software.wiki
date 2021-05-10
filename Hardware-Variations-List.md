@@ -15,7 +15,6 @@ All numbers below are their GPIO / BCM Numbers, not physical pin numbers.
 | Nebra Hotspot HAT RockPi4 | NEBHNT-HHRK4 | 1.0 | 149 | 156 | 154 |  Full | In Planning |
 | Nebra Hotspot HAT RPi | NEBHNT-HHRPI | 0.0 | 22 | 24 | 23 |  Full |  Should be compatible with 3+ & 4 |
 | Nebra Hotspot HAT RPi LIGHT | NEBHNT-HHRPL | 0.0 | 22 | 24 | 23 |  Light |  Light is compatible with all 40 pin headers |
-| Nebra Hotspot HAT Tinkerboard 1 | NEBHNT-HHTK1 | 2.0 | 167 | 163 | 162 |  Light |  Should be compatible with 3+ & 4 |
 | Nebra Hotspot HAT Tinkerboard 2 | NEBHNT-HHTK2 | 2.0 | 167 | 163 | 162 |  Full |  Should be compatible with 3+ & 4 |
 
 # Third Party Hotspots
@@ -26,8 +25,17 @@ These would also depend on their SOCs being supported by Balena.
 
 | Model | SOC/SBC | ENV Identifier | SPI Bus | Reset Pin | Status LED | Button |Type | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rak Hotspot Miner | BCM2711 (Pi4 2gb RAM)  | |  |  |   |   | Full |  |
-| OG Helium Hotspot | BCM2711 (Pi4 2gb RAM) | |  |  |   |   | Full |  |
+| Rak Hotspot Miner | BCM2711 (Pi4 2gb RAM)  |  |  |  |   |   | Full |  |
+| OG Helium Hotspot | BCM2711 (Pi4 2gb RAM) |  |  |  |   |   | Full |  |
 | Syncrobit Hotspot 1 (Pi) |  |  |  |  |   |   | Full |  |
 | Syncrobit Hotspot 2 (RK) |  |  |  |  |   |   | Full |  |
 | Bobcat Miner 300 |  |  |  |  |   |   | Full |  |
+
+# DIY Hotspots
+
+The following DIY options are also supported for light hotspot software only.
+
+| Model | SOC/SBC | ENV Identifier | SPI Bus | Reset Pin | Status LED | Button |Type | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Pi Supply IoT LoRa Gateway HAT | RPi | DIY-PISLGH | 0.0 | 22 |   |   | Light | Any pi with 40 pin header |
+| RAK2287 | RPi | DIY-RAK2287 | 0.0 | 17 |   |   | Light | Any pi with 40 pin header |
