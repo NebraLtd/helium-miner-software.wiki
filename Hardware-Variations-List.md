@@ -2,6 +2,8 @@ The following are used to track software variables required based from the Ident
 
 All numbers below are their GPIO / BCM Numbers, not physical pin numbers.
 
+Note: Light hotspot software will work on all listed as variant "full"
+
 # Nebra Hotspots
 
 | Model | ENV Identifier | SPI Bus | Reset Pin | Status LED | Button |Type | Notes |
@@ -25,7 +27,7 @@ These would also depend on their SOCs being supported by Balena.
 
 | Model | SOC/SBC | ENV Identifier | SPI Bus | Reset Pin | Status LED | Button |Type | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rak Hotspot Miner | BCM2711 (Pi4 2gb RAM)  | COMP-RAKHM |  |  |   |   | Full |  |
+| Rak Hotspot Miner | BCM2711 (Pi4 2gb RAM)  | COMP-RAKHM |  |  |   |   | Full | Only Compatible with V2 hotspots with ECC Key. |
 | OG Helium Hotspot | BCM2711 (Pi4 2gb RAM) | COMP-HELIUM |  |  |   |   | Full |  |
 | Syncrobit Hotspot 1 (Pi) |  |  |  |  |   |   | Full |  |
 | Syncrobit Hotspot 2 (RK) |  |  |  |  |   |   | Full |  |
@@ -34,6 +36,8 @@ These would also depend on their SOCs being supported by Balena.
 # DIY Hotspots
 
 The following DIY options are also supported for light hotspot software only.
+
+Please note, DIY Hotspots do not earn HNT.
 
 | Model | SOC/SBC | ENV Identifier | SPI Bus | Reset Pin | Status LED | Button |Type | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
