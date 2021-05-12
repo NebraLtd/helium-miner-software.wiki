@@ -4,7 +4,7 @@ All were tested in the UK on Smarty network (MVNO of 3UK)
 
 | Module | Status | Sim Card | Notes |
 | --- | --- | --- |  --- |
-| EG21-G | To Be Tested | Micro Sim |  |
+| EG21-G | Pass | Micro Sim |  |
 | EG25-G | Pass | Micro Sim |  |
 | EG25-E | To Be Re-tested | Micro Sim |  |
 | EG25-G SIM | Pass | Standard Size | Has Sim Card Holder On Module, however works with sim card in slot. |
