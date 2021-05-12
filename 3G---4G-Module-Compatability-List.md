@@ -6,7 +6,7 @@ All were tested in the UK on Smarty network (MVNO of 3UK)
 | --- | --- | --- |  --- |
 | EG21-G | Pass | Micro Sim |  |
 | EG25-G | Pass | Micro Sim |  |
-| EC25-E | To Be Re-tested | Micro Sim |  |
+| EC25-E | Pass | Micro Sim |  |
 | EG25-G SIM | Pass | Standard Size | Has Sim Card Holder On Module, however works with sim card in slot. |
 | SIM7100E | Pass |  Micro Sim | |
 | TELIT LE910C4-EU SIM | Pass* | Nano Sim | Pass based on same module used in the Reyax |
