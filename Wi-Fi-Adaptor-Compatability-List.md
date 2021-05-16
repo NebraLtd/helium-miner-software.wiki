@@ -3,6 +3,7 @@ This is a list of Wi-Fi adaptors we've validated work with the Balena OS based o
 | Module | Status |  Notes |
 | --- | --- | --- | 
 | RT5370 | Fully working |  | 
+| RT5372 | To be tested |  |
 | RTL8188EUS | Fully working | (CHIP_8188E_Normal_Chip_TSMC_UNKNOWN_CUT)  | 
 | RTL8188ETV | Fully working | Identifies as EUS in lsusb,  (CHIP_8188E_Normal_Chip_TSMC_D_CUT_1T1R_RomVer) | 
 | RTL8821CU | No | Also does not work on UB 20.04 / KERN 5.8 | 
