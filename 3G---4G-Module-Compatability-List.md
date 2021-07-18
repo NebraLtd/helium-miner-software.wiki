@@ -3,7 +3,7 @@ This is a list of 3G/4G Modules adaptors we've validated work with the Balena OS
 All were tested in the UK on Smarty network (MVNO of 3UK)
 
 | Module | Status | Sim Card | USB ID | Notes |
-| --- | --- | --- |  --- |
+| --- | --- | --- |  --- | --- |
 | Quectel EG21-G | Pass | Micro Sim |  | |
 | Quectel EG25-G | Pass | Micro Sim |  | |
 | Quectel EC25-E | Pass | Micro Sim |  | |
